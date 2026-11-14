@@ -621,5 +621,3 @@ The repository [README](https://github.com/VivekRajNei/llm-from-scratch/tree/mai
 - de Boer et al. (2005), "A Tutorial on the Cross-Entropy Method"
 - Salimans et al., [Evolution Strategies as a Scalable Alternative to Reinforcement Learning](https://arxiv.org/abs/1703.03864) (2017)
 - [ONNX Runtime](https://onnxruntime.ai/docs/) documentation
-
-**Next:** [Glossary](../glossary.md)
